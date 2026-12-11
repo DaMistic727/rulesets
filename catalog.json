@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T13:28:21Z",
+  "generated": "2026-12-11T21:00:36Z",
   "sources": [
     {
       "id": "sagernet",
@@ -1478,6 +1478,7 @@
         "qimao",
         "qingcloud",
         "qingtingfm",
+        "qingtingfm@ads",
         "qiniu",
         "qixin",
         "qnap",
