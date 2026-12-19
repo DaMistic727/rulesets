@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T21:00:36Z",
+  "generated": "2026-12-19T10:08:40Z",
   "sources": [
     {
       "id": "sagernet",
@@ -877,6 +877,7 @@
         "googlefcm",
         "googlefcm@!cn",
         "goproxy",
+        "goqsystem",
         "gracg",
         "grafanalabs",
         "grapheneos",
